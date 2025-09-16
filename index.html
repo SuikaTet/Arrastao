@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="style.css">
+<title>Atividade 4 — Drag & Drop</title>
+</head>
+<body>
+    <section>
+    <h1 style="text-align: center;">Atividade 4</h1>
+  <h1>Parte 1 — Bens, Direitos e Obrigações</h1>
+  <p style="margin:4px 0 12px;color:#6b7280">Usando o botão esquerdo do mouse, clique e arraste os itens abaixo até a categoria correta, classificando-os como Bens, Direitos ou Obrigações.</p>
+<!-- Início do primeiro exercício-->
+  <div id="bank1" class="bank" aria-label="Banco de palavras"></div>
+
+  <div class="categories" style="margin-top:12px">
+    <div class="category" data-bank="1" data-category="Bens" aria-label="Bens">
+      <h3>Bens</h3>
+    </div>
+    <div class="category" data-bank="1" data-category="Direitos" aria-label="Direitos">
+      <h3>Direitos</h3>
+    </div>
+    <div class="category" data-bank="1" data-category="Obrigações" aria-label="Obrigações">
+      <h3>Obrigações</h3>
+    </div>
+  </div></section>
+<!--Início do segundo exercício-->
+ <h1>Parte 2 — Ativos e Passivos</h1>
+  <p style="margin:4px 0 12px;color:#6b7280">Usando o botão esquerdo do mouse, clique e arraste os itens abaixo até a categoria correta, classificando-os como Ativos ou Passivos. Após terminar os dois desafios, clique em "Verificar" para mostrar os acertos. Para jogar novamente, clique em "Resetar".</p>
+  <div id="bank2" class="bank" aria-label="Banco de palavras"></div>
+
+  <div class="categories" style="margin-top:12px">
+    <div class="category" data-bank="2" data-category="Ativo" aria-label="Ativo">
+      <h3>Ativo</h3>
+    </div>
+    <div class="category" data-bank="2" data-category="Passivo" aria-label="Passivo">
+      <h3>Passivo</h3>
+    </div>
+  </div>
+  
+
+  <div class="controls">
+    <button id="checkAll">Verificar</button>
+    <button id="resetAll">Resetar</button>
+  </div>
+
+  <div id="result" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
